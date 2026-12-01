@@ -1,0 +1,11 @@
+node_modules/
+.clasp.json
+.clasprc.json
+.env*
+!.env.example
+*.log
+work/
+credentials*.json
+token*.json
+reports/
+.DS_Store
